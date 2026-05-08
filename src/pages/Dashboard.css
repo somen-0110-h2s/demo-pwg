@@ -1,0 +1,300 @@
+.dashboard-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3xl) 0;
+  gap: var(--space-2xl);
+}
+
+.dashboard-hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.dashboard-hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: var(--space-md);
+}
+
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dashboard-hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xl);
+  line-height: 1.6;
+}
+
+.dashboard-hero-actions {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.dashboard-hero-visual {
+  flex-shrink: 0;
+}
+
+.hero-globe {
+  font-size: 8rem;
+  animation: float 5s ease-in-out infinite;
+  filter: drop-shadow(0 0 40px rgba(6, 182, 212, 0.2));
+}
+
+/* Stats */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-lg);
+}
+
+.stat-emoji {
+  font-size: 1.8rem;
+  margin-bottom: var(--space-sm);
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Sections */
+.dashboard-section {
+  margin-bottom: var(--space-2xl);
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+}
+
+/* Trip Cards */
+.trips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-lg);
+}
+
+.trip-card {
+  cursor: pointer;
+  padding: 0;
+  overflow: hidden;
+}
+
+.trip-card-image {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.trip-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 60%);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-md);
+}
+
+.trip-card-emoji {
+  font-size: 2rem;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+.trip-card-countdown {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-md);
+  padding: 6px 12px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.countdown-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--color-cyan);
+  line-height: 1;
+}
+
+.countdown-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.trip-card-body {
+  padding: var(--space-md) var(--space-lg) var(--space-lg);
+}
+
+.trip-card-body h3 {
+  font-size: 1.2rem;
+  margin-bottom: 2px;
+}
+
+.trip-card-country {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.trip-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.trip-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.trip-card-budget {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-emerald);
+}
+
+.trip-card-days {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Trending */
+.trending-scroll {
+  display: flex;
+  gap: var(--space-md);
+  overflow-x: auto;
+  padding-bottom: var(--space-sm);
+  scroll-snap-type: x mandatory;
+}
+
+.trending-card {
+  flex-shrink: 0;
+  width: 200px;
+  cursor: pointer;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  transition: all var(--transition-base);
+  scroll-snap-align: start;
+}
+
+.trending-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-active);
+  box-shadow: var(--shadow-glow-cyan);
+}
+
+.trending-card-image {
+  height: 140px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.trending-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: var(--space-sm);
+}
+
+.trending-emoji {
+  font-size: 1.5rem;
+}
+
+.trending-rating {
+  font-size: 0.75rem;
+  color: var(--color-amber);
+  font-weight: 600;
+}
+
+.trending-card-info {
+  padding: var(--space-sm) var(--space-md);
+}
+
+.trending-card-info h4 {
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.trending-card-info p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.dashboard-empty {
+  margin-top: var(--space-xl);
+}
+
+@media (max-width: 768px) {
+  .dashboard-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-xl) 0;
+  }
+
+  .dashboard-hero-title {
+    font-size: 2rem;
+  }
+
+  .dashboard-hero-actions {
+    justify-content: center;
+  }
+
+  .hero-globe {
+    font-size: 5rem;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
